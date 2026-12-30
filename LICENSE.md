@@ -26,7 +26,7 @@ The mod is provided "as is", without warranty of any kind. The author is not lia
 
 These parts are not covered by the terms above and keep their own licence:
 
-- **phone-kit 0.3.0**, Copyright (c) 2026 dazacode, MIT or Apache 2.0, and the modified version of its runtime that comes with the mod (`phone_kit_runtime.safe.luau`), under the same licences. Their full text is in the `phone-kit` folder of the zip. Source: <https://github.com/dazacode/phone-kit>
+- **phone-kit 0.3.0**, Copyright (c) 2026 dazacode, MIT or Apache 2.0. The zip contains one of its original files (`phone_kit_runtime.luau`), unchanged. The full text of its licences is in the `phone-kit` folder of the zip. Source: <https://github.com/dazacode/phone-kit>
 - **vise.h**, from VISE, Copyright (c) 2026 letilav0, MIT, used to build the mod's plugins. Source: <https://github.com/letilav0/VISE>
 
 Grand Theft Auto and all related names and images belong to Rockstar Games and Take-Two Interactive. This mod is made by a fan and is not affiliated with them.
@@ -59,7 +59,7 @@ Le mod est fourni « tel quel », sans aucune garantie. L'auteur n'est pas respo
 
 Ces parties ne sont pas concernées par les règles ci-dessus et gardent leur propre licence :
 
-- **phone-kit 0.3.0**, Copyright (c) 2026 dazacode, MIT ou Apache 2.0, et la version modifiée de son runtime fournie avec le mod (`phone_kit_runtime.safe.luau`), sous les mêmes licences. Leur texte complet est dans le dossier `phone-kit` du zip. Source : <https://github.com/dazacode/phone-kit>
+- **phone-kit 0.3.0**, Copyright (c) 2026 dazacode, MIT ou Apache 2.0. Le zip contient un de ses fichiers d'origine (`phone_kit_runtime.luau`), sans modification. Le texte complet de ses licences est dans le dossier `phone-kit` du zip. Source : <https://github.com/dazacode/phone-kit>
 - **vise.h**, de VISE, Copyright (c) 2026 letilav0, MIT, utilisé pour fabriquer les modules du mod. Source : <https://github.com/letilav0/VISE>
 
 Grand Theft Auto ainsi que les noms et images associés appartiennent à Rockstar Games et Take-Two Interactive. Ce mod est fait par un fan et n'est pas affilié à eux.

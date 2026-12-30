@@ -18,7 +18,7 @@
 - Grow, harvest and bag weed or mushrooms.
 - Sell to the game's own dealers, or call the wholesaler and hope the meeting goes well.
 - Hire an employee at each farm. Pay them on time.
-- Run it all from an app on your in-game phone. 13 languages.
+- Run it all from a full-screen menu: M key, or RB and D-pad down on a controller. 13 languages.
 
 ## Download
 
@@ -26,7 +26,7 @@ Downloads are on the [Releases](../../releases) page. This repository does not c
 
 ## Install
 
-1. You need GTA VI with VODKA (build 1.0.2.1) and [VISE 0.9.7](https://github.com/letilav0/VISE/releases/tag/v0.9.7) (1.0.1 works too).
+1. You need GTA VI with VODKA (build 1.0.2.1) and [VISE 1.2.0](https://github.com/letilav0/VISE/releases/tag/v1.2.0) (0.9.7 and 1.0.1 work too, with some accents missing from the menu).
 2. Extract the whole zip, and close the game and VODKA.
 3. Run `INSTALLER.bat`. To remove the mod, run `RETIRER.bat`.
 
@@ -35,7 +35,7 @@ The full guide, in 12 languages, is in the zip: `GUIDE-INSTALLATION.html`. Make 
 ## Good to know
 
 - Single player only.
-- ModSDK blocks the app's icon: turn it off.
+- ModSDK can block some of the mod's texts: turn it off.
 - The money you spent is not given back if you remove the mod.
 
 ## A problem or an idea?
@@ -46,7 +46,7 @@ Open an [issue](../../issues). If you attach `vise.log`, check it first: it may 
 
 Closed source, all rights reserved: see [LICENSE.md](LICENSE.md). You can install it, play with it and make videos of it. Please do not re-upload it or reuse its files.
 
-The zip includes [phone-kit](https://github.com/dazacode/phone-kit) by dazacode, which keeps its own licence. The mod runs on [VISE](https://github.com/letilav0/VISE) by letilav0. Code and translations made with the help of Claude (AI).
+The zip includes one original file of [phone-kit](https://github.com/dazacode/phone-kit) by dazacode, which keeps its own licence. The mod runs on [VISE](https://github.com/letilav0/VISE) by letilav0. Code and translations made with the help of Claude (AI).
 
 Fan-made mod, not affiliated with Rockstar Games or Take-Two.
 
@@ -63,7 +63,7 @@ Fan-made mod, not affiliated with Rockstar Games or Take-Two.
 - Fais pousser, récolte et mets en pochons de la weed ou des champignons.
 - Vends aux revendeurs du jeu, ou appelle le grossiste en espérant que le rendez-vous se passe bien.
 - Embauche un employé dans chaque ferme. Paye-le à temps.
-- Gère tout depuis une application sur ton téléphone dans le jeu. 13 langues.
+- Gère tout depuis un menu en plein écran : touche M, ou RB et croix bas à la manette. 13 langues.
 
 ### Télécharger
 
@@ -71,7 +71,7 @@ Les fichiers sont dans la page [Releases](../../releases). Ce dépôt ne contien
 
 ### Installer
 
-1. Il te faut GTA VI avec VODKA (build 1.0.2.1) et [VISE 0.9.7](https://github.com/letilav0/VISE/releases/tag/v0.9.7) (la 1.0.1 va aussi).
+1. Il te faut GTA VI avec VODKA (build 1.0.2.1) et [VISE 1.2.0](https://github.com/letilav0/VISE/releases/tag/v1.2.0) (la 0.9.7 et la 1.0.1 vont aussi, avec des accents en moins dans le menu).
 2. Extrais tout le zip, puis ferme le jeu et VODKA.
 3. Lance `INSTALLER.bat`. Pour retirer le mod, lance `RETIRER.bat`.
 
@@ -80,7 +80,7 @@ Le guide complet, en 12 langues, est dans le zip : `GUIDE-INSTALLATION.html`. Fa
 ### À savoir
 
 - Solo uniquement.
-- ModSDK bloque l'icône de l'application : désactive-le.
+- ModSDK peut bloquer une partie des textes du mod : désactive-le.
 - L'argent dépensé n'est pas rendu si tu retires le mod.
 
 ### Un problème ou une idée ?
