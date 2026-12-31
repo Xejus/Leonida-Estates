@@ -6,18 +6,20 @@
 
 🇫🇷 [Version française plus bas](#en-français)
 
-| Clovis Way Farm | Gellhorn Avenue Farm | South Kelly County Farm |
-|:---:|:---:|:---:|
-| ![Clovis Way Farm](images/clovis-1.jpg) | ![Gellhorn Avenue Farm](images/champi-1.jpg) | ![South Kelly County Farm](images/industriel-1.jpg) |
-| $14,000, up to 4 weed pots | $50,000, up to 10 mushroom sacks | $60,000, up to 12 weed pots |
+| Clovis Way Farm | Gellhorn Avenue Farm | South Kelly County Farm | Orchard Ave Farm |
+|:---:|:---:|:---:|:---:|
+| ![Clovis Way Farm](images/clovis-1.jpg) | ![Gellhorn Avenue Farm](images/champi-1.jpg) | ![South Kelly County Farm](images/industriel-1.jpg) | ![Orchard Ave Farm](images/orchard-1.jpg) |
+| $14,000, up to 4 weed pots | $50,000, up to 10 mushroom sacks | $60,000, up to 12 weed pots | $120,000, up to 8 packages of coke |
 
 ## What it does
 
 - Buy farms, right on the spot, with your game's own money.
 - Get pots, sacks, tables, lamps and fans from three grow shops, and carry them home in your trunk.
 - Grow, harvest and bag weed or mushrooms.
+- New drug: coke. Buy the Orchard Ave Farm ($120,000), have packages delivered by van, and take each batch from table to table.
 - Sell to the game's own dealers, or call the wholesaler and hope the meeting goes well.
 - Hire an employee at each farm. Pay them on time.
+- Upgrade each farm three times: faster growth, more bags, sturdier equipment. $1,400,000 to own every upgrade.
 - Run it all from a full-screen menu: M key, or RB and D-pad down on a controller. 13 languages.
 
 ## Download
@@ -61,8 +63,10 @@ Fan-made mod, not affiliated with Rockstar Games or Take-Two.
 - Achète des fermes, directement sur place, avec l'argent de ta partie.
 - Prends pots, sacs, tables, lampes et ventilateurs dans trois magasins de culture, et ramène-les dans ton coffre.
 - Fais pousser, récolte et mets en pochons de la weed ou des champignons.
+- Nouvelle drogue : la coke. Achète la ferme d'Orchard Avenue (120 000 $), fais-toi livrer par camionnette et fais avancer chaque lot de table en table.
 - Vends aux revendeurs du jeu, ou appelle le grossiste en espérant que le rendez-vous se passe bien.
 - Embauche un employé dans chaque ferme. Paye-le à temps.
+- Améliore chaque ferme trois fois : pousse plus rapide, plus de pochons, matériel plus solide. 1 400 000 $ pour tout avoir.
 - Gère tout depuis un menu en plein écran : touche M, ou RB et croix bas à la manette. 13 langues.
 
 ### Télécharger
