@@ -18,7 +18,7 @@
 - Grow, harvest and bag weed or mushrooms.
 - New drug: coke. Buy the Orchard Ave Farm ($120,000), have packages delivered by van, and take each batch from table to table.
 - Sell to the game's own dealers, or call the wholesaler and hope the meeting goes well.
-- Hire an employee at each farm. Pay them on time.
+- Hire an employee at each farm. Pay them on time, or hire an accountant ($150,000) who does it for you.
 - Upgrade each farm three times: faster growth, more bags, sturdier equipment. $1,400,000 to own every upgrade.
 - Run it all from a full-screen menu: M key, or RB and D-pad down on a controller. 13 languages.
 
@@ -30,7 +30,7 @@ Downloads are on the [Releases](../../releases) page. This repository does not c
 
 1. You need GTA VI with VODKA (build 1.0.2.1) and [VISE 1.2.0](https://github.com/letilav0/VISE/releases/tag/v1.2.0) (0.9.7 and 1.0.1 work too, with some accents missing from the menu).
 2. Extract the whole zip, and close the game and VODKA.
-3. Run `INSTALLER.bat`. To remove the mod, run `RETIRER.bat`.
+3. Run `INSTALLER.bat`. To update, just run the new one. To remove the mod, run `RETIRER.bat`.
 
 The full guide, in 12 languages, is in the zip: `GUIDE-INSTALLATION.html`. Make a manual save before your first purchase.
 
@@ -65,7 +65,7 @@ Fan-made mod, not affiliated with Rockstar Games or Take-Two.
 - Fais pousser, récolte et mets en pochons de la weed ou des champignons.
 - Nouvelle drogue : la coke. Achète la ferme d'Orchard Avenue (120 000 $), fais-toi livrer par camionnette et fais avancer chaque lot de table en table.
 - Vends aux revendeurs du jeu, ou appelle le grossiste en espérant que le rendez-vous se passe bien.
-- Embauche un employé dans chaque ferme. Paye-le à temps.
+- Embauche un employé dans chaque ferme. Paye-le à temps, ou embauche un comptable (150 000 $) qui le fait à ta place.
 - Améliore chaque ferme trois fois : pousse plus rapide, plus de pochons, matériel plus solide. 1 400 000 $ pour tout avoir.
 - Gère tout depuis un menu en plein écran : touche M, ou RB et croix bas à la manette. 13 langues.
 
@@ -77,7 +77,7 @@ Les fichiers sont dans la page [Releases](../../releases). Ce dépôt ne contien
 
 1. Il te faut GTA VI avec VODKA (build 1.0.2.1) et [VISE 1.2.0](https://github.com/letilav0/VISE/releases/tag/v1.2.0) (la 0.9.7 et la 1.0.1 vont aussi, avec des accents en moins dans le menu).
 2. Extrais tout le zip, puis ferme le jeu et VODKA.
-3. Lance `INSTALLER.bat`. Pour retirer le mod, lance `RETIRER.bat`.
+3. Lance `INSTALLER.bat`. Pour mettre à jour, lance simplement le nouveau. Pour retirer le mod, lance `RETIRER.bat`.
 
 Le guide complet, en 12 langues, est dans le zip : `GUIDE-INSTALLATION.html`. Fais une sauvegarde manuelle avant ton premier achat.
 
